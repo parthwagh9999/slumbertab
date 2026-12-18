@@ -6,6 +6,16 @@
 
 ![SlumberTab Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Active Tab Monitor | 2. Whitelist & Shields |
+| :---: | :---: |
+| ![1. Active Tab Monitor](docs/01-overview.png)<br>_Displays active tabs, auto-sleep status, and quick controls._ | ![2. Whitelist & Shields](docs/02-action.png)<br>_Domain chips added alongside pinned/form protection toggles._ |
+
+| 3. Dark Mode & Snoozed Tabs | 4. Wake All Recovery |
+| :---: | :---: |
+| ![3. Dark Mode & Snoozed Tabs](docs/03-controls.png)<br>_Snoozed background tabs counter in dark theme._ | ![4. Wake All Recovery](docs/04-result.png)<br>_Wakes all snoozed tabs cleanly back to normal state._ |
+
 ## Overview
 Tucks idle tabs into a native low-memory nap while shielding unsaved forms, pinned tabs, and audio. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -64,6 +74,10 @@ content/
   form_guard.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
